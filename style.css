@@ -1,0 +1,99 @@
+/* Estiliza o VBox principal (raiz da Scene) */
+.root {
+    -fx-background-color: #f1f5f9;
+    -fx-padding: 35px;
+    -fx-spacing: 20px;
+    -fx-alignment: center;
+}
+
+
+.label.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-text-fill: #0f172a;
+    -fx-padding: 0 0 10px 0; /* Dá um respiro extra abaixo do título */
+}
+
+/* Estiliza todos os Labels (Peso, Altura e Resultado) */
+.label {
+    -fx-font-family: "Segoe UI", "System", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+
+/* Base do TextArea com styleClass "result" */
+.text-area.result {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-text-fill: #040e4d;
+    -fx-font-weight: bold;
+    -fx-cursor: text;
+}
+
+/* Áreas internas que costumam manter fundo branco/cinza */
+.text-area.result .scroll-pane,
+.text-area.result .scroll-pane .viewport,
+.text-area.result .content {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 4 0 4 0;
+}
+
+/* Estado de erro (adicione "error" junto com "result" no getStyleClass) */
+.text-area.result.error {
+    -fx-font-family: "Arial", "System", sans-serif;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d10520;
+}
+
+/* Centralizar o texto renderizado dentro do TextArea */
+.text-area.result.error .text {
+    -fx-text-alignment: center;
+}
+
+/* Estiliza todos os TextFields */
+.text-field {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #0f172a;
+    -fx-prompt-text-fill: #94a3b8;
+}
+
+.text-field:focused {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #6366f1;
+    -fx-effect: dropshadow(gaussian, rgba(99, 102, 241, 0.25), 8, 0, 0, 0);
+}
+
+/* Estiliza o Botão */
+.button {
+    -fx-background-color: linear-gradient(to bottom right, #6366f1, #4f46e5);
+    -fx-background-radius: 10px;
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 32px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: linear-gradient(to bottom right, #4f46e5, #4338ca);
+    -fx-effect: dropshadow(gaussian, rgba(79, 70, 229, 0.35), 12, 0, 0, 4);
+}
+
+.button:pressed {
+    -fx-background-color: #3730a3;
+    -fx-effect: none;
+}
